@@ -1,0 +1,24 @@
+{
+  "overview": "A professional Nerolac paint brand showcase website featuring product categories, a color catalogue with search, professional painting services, store locator, brand story, and contact form — all styled in Nerolac's signature red, white, and gray palette.",
+  "features": [
+    "Hero section with brand messaging and CTA",
+    "Product categories: Interior, Exterior, Wood coatings, Specialty paints",
+    "Color catalogue with 50+ swatches and search/filter",
+    "Professional services directory with details",
+    "Store locator by city or postal code",
+    "About / Brand story section with milestones",
+    "Contact form with inquiry type and validation",
+    "Sticky navigation and responsive footer"
+  ],
+  "category": "marketing-website",
+  "tags": [
+    "paint",
+    "nerolac",
+    "brand",
+    "marketing",
+    "showcase",
+    "colors",
+    "interior-design"
+  ],
+  "last_updated": "2026-05-17T12:21:17.407Z"
+}
